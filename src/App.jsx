@@ -5,6 +5,7 @@ import CategoryList from './assets/components/categories/CategoryList'
 import HomePage from './assets/components/pages/HomePage'
 import { Routes, Route, Link } from 'react-router-dom'
 import Nav from 'react-bootstrap/Nav';
+import CategoryPage from './assets/components/pages/CategoryPage'
 
 function App() {
 
@@ -27,7 +28,7 @@ function App() {
     </Nav>
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/about" element={<AboutPage />} />
+        <Route path="/category/:categoryName" element={<CategoryPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="*" element={<NotFoundPage />} /> {/* Fallback for unmatched routes */}
       </Routes>

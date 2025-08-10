@@ -4,6 +4,7 @@ import CardBody from 'react-bootstrap/esm/CardBody';
 import CardImg from 'react-bootstrap/esm/CardImg';
 import CardText from 'react-bootstrap/esm/CardText';
 import CardTitle from 'react-bootstrap/esm/CardTitle';
+import { Link } from 'react-router-dom';
 
 // interface category{
 //     id: Number;
@@ -18,7 +19,7 @@ export default function CategoryItem({category}){
         <Card style={{ width: '20rem'}}>
         <CardImg variant='top'src={category.strCategoryThumb}/>
         <CardBody>
-            <CardTitle>{category.strCategory}</CardTitle>
+            <CardTitle><Link to={`/category/${category.strCategory}`}>{category.strCategory}</Link></CardTitle>
             <CardText style={{whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis'}}>{category.strCategoryDescription}</CardText>
         </CardBody>
         </Card>
