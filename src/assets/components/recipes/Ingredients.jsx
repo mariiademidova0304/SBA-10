@@ -27,6 +27,7 @@ export default function Ingredients({recipe}) {
 
     return(
         <Container>
+            <h3> Ingredients </h3>
             {measurementsList}
         </Container>
     )

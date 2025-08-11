@@ -20,10 +20,7 @@ function App() {
         <Nav.Link href="/">Categories</Nav.Link>
       </Nav.Item>
       <Nav.Item as="li">
-        <Nav.Link eventKey="link-1">Link</Nav.Link>
-      </Nav.Item>
-      <Nav.Item as="li">
-        <Nav.Link eventKey="link-2">Link</Nav.Link>
+        <Nav.Link eventKey="link-1">Favorites</Nav.Link>
       </Nav.Item>
     </Nav>
       <Routes>
