@@ -1,5 +1,6 @@
 import { useParams } from "react-router-dom";
 import useFetchAPI from "../../utils/customHooks/useFetchAPI";
+import Ingredients from "../recipes/Ingredients";
 
 export default function RecipeDetailPage(){
     const {recipeID} = useParams();
@@ -13,6 +14,9 @@ export default function RecipeDetailPage(){
     const recipe = apiData.meals[0];
     
     return(
+        <>
         <h1>{recipe.strMeal}</h1>
+        <Ingredients recipe={recipe}/>
+        </>
     )
 }

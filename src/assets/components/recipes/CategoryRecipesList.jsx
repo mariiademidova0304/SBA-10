@@ -4,7 +4,6 @@ import Col from 'react-bootstrap/Col';
 import RecipeCard from './RecipeCard';
 
 export default function CategoryRecipesList({ meals }) {
-console.log(meals)
 
     const mealsList = meals.map(meal =>
         <Col key={meal.idMeal}>
