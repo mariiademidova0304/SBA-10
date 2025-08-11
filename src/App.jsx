@@ -10,7 +10,6 @@ import RecipeDetailPage from './assets/components/pages/RecipeDetailPage'
 
 function App() {
 
-  const ContactPage = () => <h2>Contact Page</h2>;
   const NotFoundPage = () => <h2>404 - Page Not Found</h2>;
 
   return (

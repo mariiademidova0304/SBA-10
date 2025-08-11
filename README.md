@@ -1,12 +1,9 @@
-# React + Vite
+# Description
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Recipe SPA. Shows categories on Home Page, each category then opens a new Page with a list of recipes. Each recipe card is clickable into a new page with a recipe that consists of an image, directions and ingredients and measurements. Supposed to have a separate Favorites page which I didn't get to finish. No search bar either.
+Uses react-bootstrap, react-router-dom, context provider for favorites.
 
-Currently, two official plugins are available:
+# Reflection
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The most challenging is still the context, I think I've created one, but didn't have enough time to use it. No local storage either. Still not 100% grasping when to useState and useEffect. It's more of a 'I've got a feeling I need something' than actual understanding of when it's needed. It seems that I'll need to use Promise.all for fetching API for my favorites list and that's where I got stuck and have not been able to proceed (though i found an article on Medium on that, didn't get the time to try).
+For the custom Hook I've used lesson example. Tried grasping the concept, but async functions are still a harder to understand, hence why got stuck at another one. I don't think I've got to use state outside the hook, only inside the context.
